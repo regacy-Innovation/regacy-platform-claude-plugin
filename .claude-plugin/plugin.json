@@ -1,0 +1,24 @@
+{
+  "name": "regacy-platform",
+  "displayName": "ReGACY Platform",
+  "version": "1.0.0",
+  "description": "Prepare project briefings, research summaries and mentoring notes with Reggie. Authorized users can also publish reports and delete project files or tasks.",
+  "author": {
+    "name": "ReGACY Innovation Group",
+    "url": "https://regacy-innovation.com/"
+  },
+  "homepage": "https://portal.regacy-platform.com/guides/reggie-connectors.html",
+  "repository": "https://github.com/regacy-Innovation/regacy-platform-claude-plugin",
+  "icon": "./assets/reggie.png",
+  "documentationUrl": "https://portal.regacy-platform.com/guides/reggie-connectors.html",
+  "supportUrl": "https://regacy-innovation.com/contact/",
+  "privacyPolicyUrl": "https://app.regacy-platform.com/legal/privacy-policy.en.html",
+  "termsOfServiceUrl": "https://app.regacy-platform.com/legal/terms-of-use.en.html",
+  "keywords": [
+    "regacy",
+    "reggie",
+    "project-management",
+    "market-research",
+    "mentoring"
+  ]
+}
