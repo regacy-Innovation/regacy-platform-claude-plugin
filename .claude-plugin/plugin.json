@@ -1,7 +1,7 @@
 {
   "name": "regacy-platform",
   "displayName": "ReGACY Platform",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prepare project briefings, research summaries and mentoring notes with Reggie. Authorized users can also publish reports and delete project files or tasks.",
   "author": {
     "name": "ReGACY Innovation Group",

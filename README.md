@@ -16,9 +16,9 @@ The three skills read saved records and draft an answer in the conversation. The
 
 ## What the connector can change
 
-Your ReGACY permissions determine what you can change. You can upload, replace or delete project files, delete folders and their contents, and add, edit or delete tasks, milestones and idea review items. You can also move research themes to the trash, archive solutions, remove companies from research lists, approve or reject proposed changes and cancel jobs.
+Your ReGACY permissions determine what you can change. You can upload, replace or delete project files, delete folders and their contents, and add, edit or delete tasks and milestones. You can also create idea review cycles, move research themes to the trash, archive solutions, remove companies from solutions and cancel jobs.
 
-You can publish reports, summaries, value chain maps and technology assessments in ReGACY Platform. People with access to the project can see the results. If you copy a research theme to another project, people with access to the destination can see the copy. If your account permits it, you can create clients and projects. You become the administrator of each project you create.
+You can publish keyword trend reports and value chain analyses in ReGACY Platform. People with access to the project can see the results. If you copy a research theme to another project, people with access to the destination can see the copy. If your account permits it, you can create clients and projects. You become the administrator of each project you create.
 
 ## Data and access
 
