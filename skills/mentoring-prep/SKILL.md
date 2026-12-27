@@ -13,3 +13,9 @@ Draft a discussion guide in the user's language. Use only the ReGACY Platform co
 4. Start with the idea title and review period. Give a short account of what was tested, what the evidence supports and what remains unknown. Link each point to a saved check or method by name. End with up to three questions for the mentor and one suggested next test, clearly labeled as a proposal.
 
 If access fails or no cycle is available, tell the user what is missing. Do not fill gaps with information from a different idea or cycle.
+
+## Check saved links
+
+Use the ReGACY connector attached to this plugin. Do not mix results from different connections.
+Within the selected cycle, match each method's actionIds to actions[].id, then each task's progress[].actionId to the same action ID.
+Never infer a link from a title, subject or list order. If a link is missing, say which link is unverified and list the affected items separately. Do not suggest a task for an unverified pairing.
