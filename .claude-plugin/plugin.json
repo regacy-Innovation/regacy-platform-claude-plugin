@@ -1,7 +1,7 @@
 {
   "name": "regacy-platform",
   "displayName": "ReGACY Platform",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Review research, plan tests for a business idea and prepare for mentoring with Reggie. With permission, publish reports or delete files and tasks.",
   "author": {
     "name": "ReGACY Innovation Group",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://portal.regacy-platform.com/guides/reggie-connectors.html",
   "repository": "https://github.com/regacy-Innovation/regacy-platform-claude-plugin",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/reggie.png",
   "documentationUrl": "https://portal.regacy-platform.com/guides/reggie-connectors.html",
   "supportUrl": "https://regacy-innovation.com/contact/",
   "privacyPolicyUrl": "https://app.regacy-platform.com/legal/privacy-policy.en.html",
