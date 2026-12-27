@@ -12,3 +12,9 @@ Use only the connected ReGACY Platform account and the requested records. Stop o
 3. Use `get-idea-check-plan` (ideaId, view=assessment, reportDate) for the requested review date and verify that its Gate matches the selected cycle. If the official criteria or relevant previous decision are missing, ask for the originals before drafting.
 4. Relate each business assumption to a criterion by meaning. Draft a question, a specific method and an observable target per method. Group multiple methods for the same question together.
 5. Propose 1–5 substantive actions per check, based on the work required. Keep the link to the criterion and flag missing evidence. Separate previous findings from intended outcomes.
+
+## Check saved links
+
+Use the ReGACY connector attached to this plugin. Do not mix results from different connections.
+Within the selected cycle, match each method's actionIds to actions[].id, then each task's progress[].actionId to the same action ID.
+Never infer a link from a title, subject or list order. If a link is missing, say which link is unverified and list the affected items separately. Do not suggest a task for an unverified pairing.

@@ -12,3 +12,9 @@ Use only the connected ReGACY Platform account and the requested records. Stop o
 3. Map each existing action to its check, method and target. Use the saved criteria and improvement notes where available. Keep the original action IDs.
 4. Compare purpose, intended audience and deliverable across open, completed and draft tasks. Drop paraphrases and avoid creating a task for work that is already complete.
 5. Group only new titles under their existing action. Keep external milestones out of the task list. If no new task is justified, say so.
+
+## Check saved links
+
+Use the ReGACY connector attached to this plugin. Do not mix results from different connections.
+Within the selected cycle, match each method's actionIds to actions[].id, then each task's progress[].actionId to the same action ID.
+Never infer a link from a title, subject or list order. If a link is missing, say which link is unverified and list the affected items separately. Do not suggest a task for an unverified pairing.

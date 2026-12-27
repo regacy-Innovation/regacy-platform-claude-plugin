@@ -12,3 +12,9 @@ Use only the connected ReGACY Platform account and the requested records. Stop o
 3. Confirm the reporting week and the date used for the assessment. For a manager or administrator, use `get-project-reports` (projectId, period=weekly, ideaId, date) for that idea and `get-idea-check-plan` (ideaId, view=assessment, reportDate) for the same reporting date. Stop if report access is denied.
 4. Keep each outstanding method with its parent check and Gate criterion in display order. Use cumulative evidence for assessment and count only work dated inside the week as new. Separate mentoring advice, planned outreach, customer responses and completed tests.
 5. Draft a short spoken summary of progress, open questions and next decisions. Cite dated sources for each significant change. State any gaps in coverage and leave outcomes with no evidence unresolved.
+
+## Check saved links
+
+Use the ReGACY connector attached to this plugin. Do not mix results from different connections.
+Within the selected cycle, match each method's actionIds to actions[].id, then each task's progress[].actionId to the same action ID.
+Never infer a link from a title, subject or list order. If a link is missing, say which link is unverified and list the affected items separately. Do not suggest a task for an unverified pairing.

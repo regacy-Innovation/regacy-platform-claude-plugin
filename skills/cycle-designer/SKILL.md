@@ -12,3 +12,9 @@ Use only the connected ReGACY Platform account and the requested records. Stop o
 3. Ask which new material the user wants considered. Order observations by the date of the event. Keep the author, the actual observation and the decision date together. Distinguish a proposed pivot from an adopted decision.
 4. Trace each change from an existing check through its methods and actions. Preserve IDs, evidence and completed work. Flag contradictory findings and leave unaffected items unchanged.
 5. Show the previous wording, proposed change and supporting observation for each affected item. List missing follow-ups separately. Leave cycle creation and schedule changes to the project team.
+
+## Check saved links
+
+Use the ReGACY connector attached to this plugin. Do not mix results from different connections.
+Within the selected cycle, match each method's actionIds to actions[].id, then each task's progress[].actionId to the same action ID.
+Never infer a link from a title, subject or list order. If a link is missing, say which link is unverified and list the affected items separately. Do not suggest a task for an unverified pairing.

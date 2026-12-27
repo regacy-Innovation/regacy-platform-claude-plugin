@@ -8,6 +8,10 @@ Use Reggie in Claude to turn the work saved in ReGACY Platform into a meeting br
 2. Connect ReGACY Platform and sign in with the account your organization gave you. Check the requested permissions before granting access. If you already use the ReGACY Platform connector, choose the same account. See the [connection guide](https://portal.regacy-platform.com/guides/reggie-connectors.html) for help.
 3. Start a new conversation. Name the project and, if needed, the idea, research theme or period. You can ask in your own language.
 
+If you have several ReGACY connections, open this plugin's connector details and look for `https://mcp.regacy-platform.com/claude/mcp`. Select that connection for the chat. Other connections may leave out the links between validation methods and tasks.
+
+To start a specific skill, type `/` in a new chat, select the skill and add your request. For example, choose `mentoring-prep` before a review or `action-todo` to draft follow-up tasks.
+
 ## Try it with your project
 
 Replace Spring Pilot and the example topics with your own.
