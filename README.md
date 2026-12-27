@@ -4,13 +4,11 @@ Use Reggie in Claude to turn the work saved in ReGACY Platform into a meeting br
 
 ## Get started
 
-1. Open [ReGACY Platform in the Claude plugin directory](https://claude.ai/plugins/id/15a02ee8-9fa6-4ca4-906c-3ed8a6b04b26%40anthropic-plugin-directory) and install the plugin. In Claude Code, open `/plugin` and look for ReGACY Platform in Discover.
-2. Connect ReGACY Platform and sign in with the account your organization gave you. Check the requested permissions before granting access. If you already use the ReGACY Platform connector, choose the same account. See the [connection guide](https://portal.regacy-platform.com/guides/reggie-connectors.html) for help.
-3. Start a new conversation. Name the project and, if needed, the idea, research theme or period. You can ask in your own language.
+Sign in with the ReGACY Platform account you use for the project. Check the account and permissions before granting access. See the [connection guide](https://portal.regacy-platform.com/guides/reggie-connectors.html) for setup and sign-in help.
 
-If you have several ReGACY connections, open this plugin's connector details and look for `https://mcp.regacy-platform.com/claude/mcp`. Select that connection for the chat. Other connections may leave out the links between validation methods and tasks.
+If you have several ReGACY connections, open this plugin in Claude and look under **Connectors**. Use the connection shown there for your conversation. Other connections may leave out the links between validation methods and tasks.
 
-To start a specific skill, type `/` in a new chat, select the skill and add your request. For example, choose `mentoring-prep` before a review or `action-todo` to draft follow-up tasks.
+Start a new conversation and name the project. You can ask in your own language or choose a skill first. For example, choose **mentoring-prep** before a review or **action-todo** to draft follow-up tasks.
 
 ## Try it with your project
 
@@ -45,7 +43,7 @@ Your ReGACY project role determines what you can see and change. Apart from draf
 
 ## Data and access
 
-Claude sends the inputs for the selected tool to the ReGACY Platform MCP server at `https://mcp.regacy-platform.com/claude/mcp`. Inputs can include names, search terms, record IDs, text, files and requested changes. The server returns authorized records, which can include personal information. Changes are saved in ReGACY Platform. This plugin ships no executable code, keeps no separate database and sends no data to other connectors.
+Claude sends the inputs for the selected tool to the ReGACY Platform MCP server shown in the connector details. Inputs can include names, search terms, record IDs, text, files and requested changes. The server returns authorized records, which can include personal information. Changes are saved in ReGACY Platform. This plugin ships no executable code, keeps no separate database and sends no data to other connectors.
 
 To disconnect, open ReGACY Platform in Claude's connector settings and select Disconnect. For help, [contact ReGACY](https://regacy-innovation.com/contact/). Leave passwords and private project content out of support requests.
 
